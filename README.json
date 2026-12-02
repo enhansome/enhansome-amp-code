@@ -19,7 +19,7 @@
             "open_issues": 20,
             "owner": "modelcontextprotocol",
             "repo": "use-mcp",
-            "stars": 1027,
+            "stars": 1026,
             "topics": []
           },
           "first_seen": "2026-08-29T00:45:00.995Z"
@@ -139,11 +139,11 @@
             "id": 1107676388,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-26T05:17:32Z",
-            "open_issues": 109,
+            "last_commit": "2026-12-02T11:33:41Z",
+            "open_issues": 92,
             "owner": "junhoyeo",
             "repo": "tokscale",
-            "stars": 5928,
+            "stars": 5935,
             "topics": [
               "ai",
               "ai-agents",
@@ -181,11 +181,11 @@
             "id": 1116744615,
             "language": "Lean",
             "license": null,
-            "last_commit": "2026-12-01T00:53:57Z",
-            "open_issues": 16,
+            "last_commit": "2026-12-02T13:47:47Z",
+            "open_issues": 21,
             "owner": "Th0rgal",
             "repo": "orb",
-            "stars": 729,
+            "stars": 730,
             "topics": [
               "ai-agents",
               "autonomous-agents",
@@ -371,11 +371,11 @@
             "id": 1079177786,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T06:14:09Z",
-            "open_issues": 9,
+            "last_commit": "2026-12-02T12:24:45Z",
+            "open_issues": 8,
             "owner": "tao12345666333",
             "repo": "amp-acp",
-            "stars": 110,
+            "stars": 111,
             "topics": [
               "acp",
               "amp",
@@ -417,7 +417,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:19:53.061Z",
+    "last_updated": "2026-12-02T14:10:34.215Z",
     "original_repository_info": {
       "archived": true,
       "description": "An unofficial curated list of resources for Amp, an AI coding agent.",
